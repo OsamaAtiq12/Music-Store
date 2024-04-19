@@ -162,10 +162,8 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 .env.dev
-.env.local
 env/
 venv/
 ENV/
@@ -206,8 +204,7 @@ cython_debug/
 media/
 staticfiles/
 static/
-.env.production
-.vscode
 music_env
 
 .DS_Store
+config.bat
